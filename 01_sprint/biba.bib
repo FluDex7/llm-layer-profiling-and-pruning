@@ -1,0 +1,659 @@
+% =====================================================================
+% Список литературы НИР «Послойный профиль потока в LLM и предсказание
+% удаляемых слоёв». Стиль: biblatex-gost (gost-numeric), ГОСТ Р 7.0.5-2008.
+% Все записи сверены по страницам публикаций (дата обращения 07.12.2026).
+% =====================================================================
+
+% ---------------------- Опорные работы научной группы ----------------------
+
+@article{samarin2026idap,
+  author    = {Samarin, Aleksei and Nazarenko, Artem A. and Kotenko, Egor and Savelev, Alexander and Toropov, Aleksei and Motyko, Alexandr and Malykh, Valentin},
+  title     = {{IDAP++}: Advancing Divergence-Aware Pruning with Joint Filter and Layer Optimization},
+  journal   = {Proceedings of the ACM on Management of Data},
+  volume    = {4},
+  number    = {1},
+  year      = {2026},
+  note      = {Препринт: arXiv:2511.20141},
+  url       = {https://arxiv.org/abs/2511.20141},
+  urldate   = {2026-12-07}
+}
+
+@article{samarin2026ifap,
+  author    = {Samarin, Aleksei and Nazarenko, Artem and Kotenko, Egor and Toropov, Aleksei and Savelev, Alexander and Motyko, Alexander and Malykh, Valentin},
+  title     = {Flow-Guided Neural Pruning: Signal-Flow Framework for Multi-Architecture Model Compression},
+  journal   = {Machine Learning and Knowledge Extraction},
+  volume    = {8},
+  number    = {8},
+  pages     = {236},
+  year      = {2026},
+  url       = {https://www.mdpi.com/2504-4990/8/8/236},
+  urldate   = {2026-12-07}
+}
+
+% ---------------------- Архитектура и предпосылки ----------------------
+
+@inproceedings{vaswani2017attention,
+  author    = {Vaswani, Ashish and Shazeer, Noam and Parmar, Niki and Uszkoreit, Jakob and Jones, Llion and Gomez, Aidan N. and Kaiser, Łukasz and Polosukhin, Illia},
+  title     = {Attention Is All You Need},
+  booktitle = {Advances in Neural Information Processing Systems 30 (NIPS 2017)},
+  year      = {2017},
+  pages     = {5998--6008},
+  url       = {https://arxiv.org/abs/1706.03762},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{he2016deep,
+  author    = {He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian},
+  title     = {Deep Residual Learning for Image Recognition},
+  booktitle = {Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2016},
+  pages     = {770--778},
+  url       = {https://arxiv.org/abs/1512.03385},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{veit2016residual,
+  author    = {Veit, Andreas and Wilber, Michael J. and Belongie, Serge},
+  title     = {Residual Networks Behave Like Ensembles of Relatively Shallow Networks},
+  booktitle = {Advances in Neural Information Processing Systems 29 (NIPS 2016)},
+  year      = {2016},
+  pages     = {550--558},
+  url       = {https://arxiv.org/abs/1605.06431},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{huang2016deep,
+  author    = {Huang, Gao and Sun, Yu and Liu, Zhuang and Sedra, Daniel and Weinberger, Kilian Q.},
+  title     = {Deep Networks with Stochastic Depth},
+  booktitle = {Computer Vision -- ECCV 2016. Lecture Notes in Computer Science, vol. 9908},
+  publisher = {Springer},
+  year      = {2016},
+  pages     = {646--661},
+  url       = {https://arxiv.org/abs/1603.09382},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{fan2020reducing,
+  author    = {Fan, Angela and Grave, Edouard and Joulin, Armand},
+  title     = {Reducing Transformer Depth on Demand with Structured Dropout},
+  booktitle = {International Conference on Learning Representations (ICLR 2020)},
+  year      = {2020},
+  url       = {https://arxiv.org/abs/1909.11556},
+  urldate   = {2026-12-07}
+}
+
+@article{sajjad2023effect,
+  author    = {Sajjad, Hassan and Dalvi, Fahim and Durrani, Nadir and Nakov, Preslav},
+  title     = {On the Effect of Dropping Layers of Pre-trained Transformer Models},
+  journal   = {Computer Speech \& Language},
+  volume    = {77},
+  pages     = {101429},
+  year      = {2023},
+  url       = {https://arxiv.org/abs/2004.03844},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{xiong2020layer,
+  author    = {Xiong, Ruibin and Yang, Yunchang and He, Di and Zheng, Kai and Zheng, Shuxin and Xing, Chen and Zhang, Huishuai and Lan, Yanyan and Wang, Liwei and Liu, Tieyan},
+  title     = {On Layer Normalization in the Transformer Architecture},
+  booktitle = {Proceedings of the 37th International Conference on Machine Learning. PMLR, vol. 119},
+  year      = {2020},
+  pages     = {10524--10533},
+  url       = {https://proceedings.mlr.press/v119/xiong20b.html},
+  urldate   = {2026-12-07}
+}
+
+@online{elhage2021framework,
+  author    = {Elhage, Nelson and Nanda, Neel and Olsson, Catherine and others},
+  title     = {A Mathematical Framework for Transformer Circuits},
+  organization = {Transformer Circuits Thread},
+  year      = {2021},
+  url       = {https://transformer-circuits.pub/2021/framework/index.html},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{sun2025curse,
+  author    = {Sun, Wenfang and Song, Xinyuan and Li, Pengxiang and Yin, Lu and Zheng, Yefeng and Liu, Shiwei},
+  title     = {The Curse of Depth in Large Language Models},
+  booktitle = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2502.05795},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{razzhigaev2024transformer,
+  author    = {Razzhigaev, Anton and Mikhalchuk, Matvey and Goncharova, Elizaveta and Gerasimenko, Nikolai and Oseledets, Ivan and Dimitrov, Denis and Kuznetsov, Andrey},
+  title     = {Your Transformer is Secretly Linear},
+  booktitle = {Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  address   = {Bangkok},
+  publisher = {Association for Computational Linguistics},
+  year      = {2024},
+  pages     = {5376--5384},
+  url       = {https://aclanthology.org/2024.acl-long.293/},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{sun2025painters,
+  author    = {Sun, Qi and Pickett, Marc and Nain, Aakash Kumar and Jones, Llion},
+  title     = {Transformer Layers as Painters},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume    = {39},
+  number    = {24},
+  year      = {2025},
+  pages     = {25219--25227},
+  url       = {https://ojs.aaai.org/index.php/AAAI/article/view/34708},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{lad2025robustness,
+  author    = {Lad, Vedang and Lee, Jin Hwa and Gurnee, Wes and Tegmark, Max},
+  title     = {The Remarkable Robustness of {LLMs}: Stages of Inference?},
+  booktitle = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2406.19384},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{sun2024massive,
+  author    = {Sun, Mingjie and Chen, Xinlei and Kolter, J. Zico and Liu, Zhuang},
+  title     = {Massive Activations in Large Language Models},
+  booktitle = {First Conference on Language Modeling (COLM 2024)},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2402.17762},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{xiao2024efficient,
+  author    = {Xiao, Guangxuan and Tian, Yuandong and Chen, Beidi and Han, Song and Lewis, Mike},
+  title     = {Efficient Streaming Language Models with Attention Sinks},
+  booktitle = {International Conference on Learning Representations (ICLR 2024)},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2309.17453},
+  urldate   = {2026-12-07}
+}
+
+@online{belrose2023eliciting,
+  author    = {Belrose, Nora and Ostrovsky, Igor and McKinney, Lev and Furman, Zach and Smith, Logan and Halawi, Danny and Biderman, Stella and Steinhardt, Jacob},
+  title     = {Eliciting Latent Predictions from Transformers with the Tuned Lens},
+  year      = {2023},
+  note      = {arXiv:2303.08112},
+  url       = {https://arxiv.org/abs/2303.08112},
+  urldate   = {2026-12-07}
+}
+
+% ---------------------- Сжатие языковых моделей ----------------------
+
+@online{kaplan2020scaling,
+  author    = {Kaplan, Jared and McCandlish, Sam and Henighan, Tom and Brown, Tom B. and Chess, Benjamin and Child, Rewon and Gray, Scott and Radford, Alec and Wu, Jeffrey and Amodei, Dario},
+  title     = {Scaling Laws for Neural Language Models},
+  year      = {2020},
+  note      = {arXiv:2001.08361},
+  url       = {https://arxiv.org/abs/2001.08361},
+  urldate   = {2026-12-07}
+}
+
+@article{zhu2024survey,
+  author    = {Zhu, Xunyu and Li, Jian and Liu, Yong and Ma, Can and Wang, Weiping},
+  title     = {A Survey on Model Compression for Large Language Models},
+  journal   = {Transactions of the Association for Computational Linguistics},
+  volume    = {12},
+  pages     = {1556--1577},
+  year      = {2024},
+  url       = {https://aclanthology.org/2024.tacl-1.85/},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{frantar2023gptq,
+  author    = {Frantar, Elias and Ashkboos, Saleh and Hoefler, Torsten and Alistarh, Dan},
+  title     = {{GPTQ}: Accurate Post-Training Quantization for Generative Pre-trained Transformers},
+  booktitle = {International Conference on Learning Representations (ICLR 2023)},
+  year      = {2023},
+  url       = {https://arxiv.org/abs/2210.17323},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{frantar2023sparsegpt,
+  author    = {Frantar, Elias and Alistarh, Dan},
+  title     = {{SparseGPT}: Massive Language Models Can be Accurately Pruned in One-Shot},
+  booktitle = {Proceedings of the 40th International Conference on Machine Learning. PMLR, vol. 202},
+  year      = {2023},
+  pages     = {10323--10337},
+  url       = {https://proceedings.mlr.press/v202/frantar23a.html},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{sun2024wanda,
+  author    = {Sun, Mingjie and Liu, Zhuang and Bair, Anna and Kolter, J. Zico},
+  title     = {A Simple and Effective Pruning Approach for Large Language Models},
+  booktitle = {International Conference on Learning Representations (ICLR 2024)},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2306.11695},
+  urldate   = {2026-12-07}
+}
+
+@online{hinton2015distilling,
+  author    = {Hinton, Geoffrey and Vinyals, Oriol and Dean, Jeff},
+  title     = {Distilling the Knowledge in a Neural Network},
+  year      = {2015},
+  note      = {arXiv:1503.02531},
+  url       = {https://arxiv.org/abs/1503.02531},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{molchanov2019importance,
+  author    = {Molchanov, Pavlo and Mallya, Arun and Tyree, Stephen and Frosio, Iuri and Kautz, Jan},
+  title     = {Importance Estimation for Neural Network Pruning},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2019},
+  pages     = {11264--11272},
+  url       = {https://arxiv.org/abs/1906.10771},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{ma2023llmpruner,
+  author    = {Ma, Xinyin and Fang, Gongfan and Wang, Xinchao},
+  title     = {{LLM-Pruner}: On the Structural Pruning of Large Language Models},
+  booktitle = {Advances in Neural Information Processing Systems 36 (NeurIPS 2023)},
+  year      = {2023},
+  url       = {https://arxiv.org/abs/2305.11627},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{ashkboos2024slicegpt,
+  author    = {Ashkboos, Saleh and Croci, Maximilian L. and Gennari do Nascimento, Marcelo and Hoefler, Torsten and Hensman, James},
+  title     = {{SliceGPT}: Compress Large Language Models by Deleting Rows and Columns},
+  booktitle = {International Conference on Learning Representations (ICLR 2024)},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2401.15024},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{xia2024sheared,
+  author    = {Xia, Mengzhou and Gao, Tianyu and Zeng, Zhiyuan and Chen, Danqi},
+  title     = {Sheared {LLaMA}: Accelerating Language Model Pre-training via Structured Pruning},
+  booktitle = {International Conference on Learning Representations (ICLR 2024)},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2310.06694},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{muralidharan2024minitron,
+  author    = {Muralidharan, Saurav and Turuvekere Sreenivas, Sharath and Joshi, Raviraj and Chochowski, Marcin and Patwary, Mostofa and Shoeybi, Mohammad and Catanzaro, Bryan and Kautz, Jan and Molchanov, Pavlo},
+  title     = {Compact Language Models via Pruning and Knowledge Distillation},
+  booktitle = {Advances in Neural Information Processing Systems 37 (NeurIPS 2024)},
+  year      = {2024},
+  pages     = {41076--41102},
+  url       = {https://arxiv.org/abs/2407.14679},
+  urldate   = {2026-12-07}
+}
+
+@online{sreenivas2024minitron,
+  author    = {Turuvekere Sreenivas, Sharath and Muralidharan, Saurav and Joshi, Raviraj and Chochowski, Marcin and others},
+  title     = {{LLM} Pruning and Distillation in Practice: The Minitron Approach},
+  year      = {2024},
+  note      = {arXiv:2408.11796},
+  url       = {https://arxiv.org/abs/2408.11796},
+  urldate   = {2026-12-07}
+}
+
+@online{meta2024llama32,
+  author    = {{Meta AI}},
+  title     = {Llama 3.2: Revolutionizing edge {AI} and vision with open, customizable models},
+  year      = {2024},
+  date      = {2024-09-25},
+  url       = {https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{elhoushi2024layerskip,
+  author    = {Elhoushi, Mostafa and Shrivastava, Akshat and Liskovich, Diana and Hosmer, Basil and Wasti, Bram and others},
+  title     = {{LayerSkip}: Enabling Early Exit Inference and Self-Speculative Decoding},
+  booktitle = {Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  address   = {Bangkok},
+  publisher = {Association for Computational Linguistics},
+  year      = {2024},
+  pages     = {12622--12642},
+  url       = {https://aclanthology.org/2024.acl-long.681/},
+  urldate   = {2026-12-07}
+}
+
+@online{raposo2024mixture,
+  author    = {Raposo, David and Ritter, Sam and Richards, Blake and Lillicrap, Timothy and Humphreys, Peter Conway and Santoro, Adam},
+  title     = {Mixture-of-Depths: Dynamically allocating compute in transformer-based language models},
+  year      = {2024},
+  note      = {arXiv:2404.02258},
+  url       = {https://arxiv.org/abs/2404.02258},
+  urldate   = {2026-12-07}
+}
+
+% ---------------------- Удаление слоёв: критерии ----------------------
+
+@inproceedings{men2025shortgpt,
+  author    = {Men, Xin and Xu, Mingyu and Zhang, Qingyu and Yuan, Qianhao and Wang, Bingning and Lin, Hongyu and Lu, Yaojie and Han, Xianpei and Chen, Weipeng},
+  title     = {{ShortGPT}: Layers in Large Language Models are More Redundant Than You Expect},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2025},
+  address   = {Vienna},
+  publisher = {Association for Computational Linguistics},
+  year      = {2025},
+  pages     = {20192--20204},
+  url       = {https://aclanthology.org/2025.findings-acl.1035/},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{gromov2025unreasonable,
+  author    = {Gromov, Andrey and Tirumala, Kushal and Shapourian, Hassan and Glorioso, Paolo and Roberts, Daniel A.},
+  title     = {The Unreasonable Ineffectiveness of the Deeper Layers},
+  booktitle = {International Conference on Learning Representations (ICLR 2025)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2403.17887},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{song2024sleb,
+  author    = {Song, Jiwon and Oh, Kyungseok and Kim, Taesu and Kim, Hyungjun and Kim, Yulhwa and Kim, Jae-Joon},
+  title     = {{SLEB}: Streamlining {LLMs} through Redundancy Verification and Elimination of Transformer Blocks},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning. PMLR, vol. 235},
+  year      = {2024},
+  pages     = {46136--46155},
+  url       = {https://proceedings.mlr.press/v235/song24f.html},
+  urldate   = {2026-12-07}
+}
+
+@online{kim2024shortened,
+  author    = {Kim, Bo-Kyeong and Kim, Geonmin and Kim, Tae-Ho and Castells, Thibault and Choi, Shinkook and Shin, Junho and Song, Hyoung-Kyu},
+  title     = {Shortened {LLaMA}: Depth Pruning for Large Language Models with Comparison of Retraining Methods},
+  year      = {2024},
+  note      = {arXiv:2402.02834. Ранняя версия представлена на ICLR 2024 Workshop ME-FoMo},
+  url       = {https://arxiv.org/abs/2402.02834},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{yang2024laco,
+  author    = {Yang, Yifei and Cao, Zouying and Zhao, Hai},
+  title     = {{LaCo}: Large Language Model Pruning via Layer Collapse},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2024},
+  address   = {Miami},
+  publisher = {Association for Computational Linguistics},
+  year      = {2024},
+  pages     = {6401--6417},
+  url       = {https://aclanthology.org/2024.findings-emnlp.372/},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{chen2025streamlining,
+  author    = {Chen, Xiaodong and Hu, Yuxuan and Zhang, Jing and Wang, Yanling and Li, Cuiping and Chen, Hong},
+  title     = {Streamlining Redundant Layers to Compress Large Language Models},
+  booktitle = {International Conference on Learning Representations (ICLR 2025)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2403.19135},
+  urldate   = {2026-12-07}
+}
+
+@online{zhang2024finercut,
+  author    = {Zhang, Yang and Li, Yawei and Wang, Xinpeng and Shen, Qianli and Plank, Barbara and Bischl, Bernd and Rezaei, Mina and Kawaguchi, Kenji},
+  title     = {{FinerCut}: Finer-grained Interpretable Layer Pruning for Large Language Models},
+  year      = {2024},
+  note      = {arXiv:2405.18218},
+  url       = {https://arxiv.org/abs/2405.18218},
+  urldate   = {2026-12-07}
+}
+
+@online{he2024matters,
+  author    = {He, Shwai and Sun, Guoheng and Shen, Zheyu and Li, Ang},
+  title     = {What Matters in Transformers? Not All Attention is Needed},
+  year      = {2024},
+  note      = {arXiv:2406.15786},
+  url       = {https://arxiv.org/abs/2406.15786},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{zhong2025blockpruner,
+  author    = {Zhong, Longguang and Wan, Fanqi and Chen, Ruijun and Quan, Xiaojun and Li, Liangzhi},
+  title     = {{BlockPruner}: Fine-grained Pruning for Large Language Models},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2025},
+  address   = {Vienna},
+  publisher = {Association for Computational Linguistics},
+  year      = {2025},
+  pages     = {5065--5080},
+  url       = {https://aclanthology.org/2025.findings-acl.262/},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{lu2026reassessing,
+  author    = {Lu, Yao and Cheng, Hao and Fang, Yujie and Wang, Zeyu and Wei, Jiaheng and Xu, Dongwei and Xuan, Qi and Zhu, Zhaowei},
+  title     = {Reassessing Layer Pruning in {LLMs}: New Insights and Methods},
+  booktitle = {International Conference on Learning Representations (ICLR 2026)},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2411.15558},
+  urldate   = {2026-12-07}
+}
+
+@online{yuan2025e3pruner,
+  author    = {Yuan, Tao and Bai, Haoli and Pan, Yinfei and Cao, Xuyang and Zhang, Tianyu and Hou, Lu and Hu, Ting and Yu, Xianzhi},
+  title     = {{E$^3$-Pruner}: Towards Efficient, Economical, and Effective Layer Pruning for Large Language Models},
+  year      = {2025},
+  note      = {arXiv:2511.17205},
+  url       = {https://arxiv.org/abs/2511.17205},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{wee2025prompt,
+  author    = {Wee, Juyun and Park, Minjae and Lee, Jaeho},
+  title     = {Prompt-based Depth Pruning of Large Language Models},
+  booktitle = {Proceedings of the 42nd International Conference on Machine Learning. PMLR, vol. 267},
+  year      = {2025},
+  pages     = {65936--65948},
+  url       = {https://proceedings.mlr.press/v267/wee25a.html},
+  urldate   = {2026-12-07}
+}
+
+@online{ding2026cooperative,
+  author    = {Ding, Xuan and Tong, Pengyu and Duan, Ranjie and Zhang, Yunjian and Sun, Rui and Zhu, Yao},
+  title     = {Pruning as a Cooperative Game: Surrogate-Assisted Layer Contribution Estimation for Large Language Models},
+  year      = {2026},
+  note      = {arXiv:2602.07804},
+  url       = {https://arxiv.org/abs/2602.07804},
+  urldate   = {2026-12-07}
+}
+
+@online{yun2026locality,
+  author    = {Yun, Vincent-Daniel and Kim, Youngrae and Lim, Woosang and Heo, YoungJin and Kim, Minkyu and Lee, Sunwoo},
+  title     = {Locality-Aware Redundancy Pruning for {LLM} Depth Compression},
+  year      = {2026},
+  note      = {arXiv:2605.27786},
+  url       = {https://arxiv.org/abs/2605.27786},
+  urldate   = {2026-12-07}
+}
+
+@online{zhang2026miprun,
+  author    = {Zhang, Hao and Zhang, Zhibin and Wu, Guangxin and Chen, He and Guo, Jiafeng and Cheng, Xueqi},
+  title     = {{MI-PRUN}: Optimize Large Language Model Pruning via Mutual Information},
+  year      = {2026},
+  note      = {arXiv:2601.07212},
+  url       = {https://arxiv.org/abs/2601.07212},
+  urldate   = {2026-12-07}
+}
+
+@online{kim2026calibration,
+  author    = {Kim, Minkyu and Yun, Vincent-Daniel and Kim, Youngrae and Cho, Suin and Lim, Woosang and Lee, Sunwoo},
+  title     = {Rethinking Layer Redundancy: Calibration Matters More Than Search in {LLM} Depth Pruning},
+  year      = {2026},
+  note      = {arXiv:2604.24938},
+  url       = {https://arxiv.org/abs/2604.24938},
+  urldate   = {2026-12-07}
+}
+
+@online{su2026repair,
+  author    = {Su, Jianchang and Xiang, Dawei and Zhang, Yifan and Zhang, Wei},
+  title     = {Repair Changes Which Layers to Remove: Exact Optima for Depth Pruning of Language Models},
+  year      = {2026},
+  note      = {arXiv:2610.30552},
+  url       = {https://arxiv.org/abs/2610.30552},
+  urldate   = {2026-12-07}
+}
+
+% ---------------------- Восстановление ----------------------
+
+@inproceedings{hu2022lora,
+  author    = {Hu, Edward J. and Shen, Yelong and Wallis, Phillip and Allen-Zhu, Zeyuan and Li, Yuanzhi and Wang, Shean and Wang, Lu and Chen, Weizhu},
+  title     = {{LoRA}: Low-Rank Adaptation of Large Language Models},
+  booktitle = {International Conference on Learning Representations (ICLR 2022)},
+  year      = {2022},
+  url       = {https://arxiv.org/abs/2106.09685},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{dettmers2023qlora,
+  author    = {Dettmers, Tim and Pagnoni, Artidoro and Holtzman, Ari and Zettlemoyer, Luke},
+  title     = {{QLoRA}: Efficient Finetuning of Quantized {LLMs}},
+  booktitle = {Advances in Neural Information Processing Systems 36 (NeurIPS 2023)},
+  year      = {2023},
+  url       = {https://arxiv.org/abs/2305.14314},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{shopkhoev2025replaceme,
+  author    = {Shopkhoev, Dmitriy and Ali, Ammar and Zhussip, Magauiya and Malykh, Valentin and Lefkimmiatis, Stamatios and Komodakis, Nikos and Zagoruyko, Sergey},
+  title     = {{ReplaceMe}: Network Simplification via Depth Pruning and Transformer Block Linearization},
+  booktitle = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2505.02819},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{chen2025linearpatch,
+  author    = {Chen, Xinrui and Bai, Haoli and Yuan, Tao and Liu, Ruikang and Zhao, Kang and Yu, Xianzhi and Hou, Lu and Guan, Tian and He, Yonghong and Yuan, Chun},
+  title     = {A Simple Linear Patch Revives Layer-Pruned Large Language Models},
+  booktitle = {Advances in Neural Information Processing Systems 38 (NeurIPS 2025)},
+  year      = {2025},
+  url       = {https://arxiv.org/abs/2505.24680},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{chen2026prunecomp,
+  author    = {Chen, Xinrui and Zhang, Hongxing and Zeng, Fanyi and Wei, Yongxian and Wang, Yizhi and Ling, Xitong and Li, Guanghao and Yuan, Chun},
+  title     = {{Prune\&Comp}: Free Lunch for Layer-Pruned {LLMs} via Iterative Pruning with Magnitude Compensation},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume    = {40},
+  number    = {24},
+  year      = {2026},
+  pages     = {20316--20324},
+  url       = {https://ojs.aaai.org/index.php/AAAI/article/view/39120},
+  urldate   = {2026-12-07}
+}
+
+% ---------------------- Оценка ----------------------
+
+@online{song2025demystifying,
+  author    = {Song, Xinyuan and Wang, Keyu and Li, PengXiang and Yin, Lu and Liu, Shiwei},
+  title     = {Demystifying the Roles of {LLM} Layers in Retrieval, Knowledge, and Reasoning},
+  year      = {2025},
+  note      = {arXiv:2510.02091},
+  url       = {https://arxiv.org/abs/2510.02091},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{wang2026fewer,
+  author    = {Wang, Keyu and Lyu, Tian and Su, Guinan and Yin, Lu and Canini, Marco and Geiping, Jonas and Liu, Shiwei},
+  title     = {When Fewer Layers Break More Chains: Layer Pruning Harms Test-Time Scaling in {LLMs}},
+  booktitle = {Conference on Language Modeling (COLM 2026)},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2510.22228},
+  urldate   = {2026-12-07}
+}
+
+@online{shrestha2026limits,
+  author    = {Shrestha, Safal and Shrestha, Anubhav and Nepal, Aadim and Kim, Minwu and Ross, Keith},
+  title     = {On the Limits of Layer Pruning for Generative Reasoning in Large Language Models},
+  year      = {2026},
+  note      = {arXiv:2602.01997},
+  url       = {https://arxiv.org/abs/2602.01997},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{dror2018hitchhiker,
+  author    = {Dror, Rotem and Baumer, Gili and Shlomov, Segev and Reichart, Roi},
+  title     = {The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing},
+  booktitle = {Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  address   = {Melbourne},
+  publisher = {Association for Computational Linguistics},
+  year      = {2018},
+  pages     = {1383--1392},
+  url       = {https://aclanthology.org/P18-1128/},
+  urldate   = {2026-12-07}
+}
+
+@online{gao2023framework,
+  author    = {Gao, Leo and Tow, Jonathan and Abbasi, Baber and Biderman, Stella and Black, Sid and others},
+  title     = {A framework for few-shot language model evaluation},
+  version   = {v0.4.0},
+  organization = {Zenodo},
+  year      = {2023},
+  url       = {https://zenodo.org/records/10256836},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{merity2017pointer,
+  author    = {Merity, Stephen and Xiong, Caiming and Bradbury, James and Socher, Richard},
+  title     = {Pointer Sentinel Mixture Models},
+  booktitle = {International Conference on Learning Representations (ICLR 2017)},
+  year      = {2017},
+  url       = {https://arxiv.org/abs/1609.07843},
+  urldate   = {2026-12-07}
+}
+
+@inproceedings{hendrycks2021measuring,
+  author    = {Hendrycks, Dan and Burns, Collin and Basart, Steven and Zou, Andy and Mazeika, Mantas and Song, Dawn and Steinhardt, Jacob},
+  title     = {Measuring Massive Multitask Language Understanding},
+  booktitle = {International Conference on Learning Representations (ICLR 2021)},
+  year      = {2021},
+  url       = {https://arxiv.org/abs/2009.03300},
+  urldate   = {2026-12-07}
+}
+
+@online{cobbe2021training,
+  author    = {Cobbe, Karl and Kosaraju, Vineet and Bavarian, Mohammad and Chen, Mark and Jun, Heewoo and others},
+  title     = {Training Verifiers to Solve Math Word Problems},
+  year      = {2021},
+  note      = {arXiv:2110.14168},
+  url       = {https://arxiv.org/abs/2110.14168},
+  urldate   = {2026-12-07}
+}
+
+@online{qwen2025report,
+  author    = {{Qwen Team}},
+  title     = {{Qwen2.5} Technical Report},
+  year      = {2024},
+  note      = {arXiv:2412.15115},
+  url       = {https://arxiv.org/abs/2412.15115},
+  urldate   = {2026-12-07}
+}
+
+% ---------------------- Патентные документы ----------------------
+
+@online{pat2026salesforce,
+  author    = {Xu, Yuhui and Tan, Juntao and Sahoo, Doyen and others},
+  title     = {Systems and methods for entropy-based pruning of neural network models},
+  note      = {Заявка US20260244926A1 США; заявитель Salesforce, Inc.; приоритет 17.02.2025; опубл. 20.08.2026},
+  year      = {2026},
+  url       = {https://patents.google.com/patent/US20260244926A1/en},
+  urldate   = {2026-12-07}
+}
+
+@online{pat2026mercedes,
+  author    = {Atif, Farris and Baur, Immanuel and Heidrich, Benedikt and others},
+  title     = {Small Language Models For In-Vehicle Function-Calling},
+  note      = {Заявка US20260133859A1 США; заявитель Mercedes-Benz Group AG; приоритет 30.10.2024; опубл. 14.05.2026},
+  year      = {2026},
+  url       = {https://patents.google.com/patent/US20260133859A1/en},
+  urldate   = {2026-12-07}
+}
+
+@online{pat2024nota,
+  author    = {Park, Hancheol},
+  title     = {Method and system for compressing model for natural language understanding with layer pruning},
+  note      = {Заявка US20240127120A1 США; заявитель Nota, Inc.; приоритет 14.10.2022; опубл. 18.04.2024},
+  year      = {2024},
+  url       = {https://patents.google.com/patent/US20240127120A1/en},
+  urldate   = {2026-12-07}
+}
